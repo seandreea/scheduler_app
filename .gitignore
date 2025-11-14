@@ -1,0 +1,6 @@
+.vscode/
+/vendor/
+/slim-test/
+/code/logs
+/coverage/
+.phpunit.result.cache
