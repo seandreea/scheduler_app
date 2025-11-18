@@ -37,6 +37,12 @@ cd scheduler_app
 ./bin/docker-up.sh
 ```
 
+4. Run Composer:
+
+```bash
+docker compose run --rm composer install
+```
+
 ---
 
 ## Usage
