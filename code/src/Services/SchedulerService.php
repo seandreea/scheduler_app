@@ -45,6 +45,7 @@ class SchedulerService
 
             if (empty($eligibleEmployees)) {
                 $this->infeasibleTasks[] = $task->getId();
+                continue;
             }
 
             if ($this->mode === 'cost') {
@@ -75,7 +76,8 @@ class SchedulerService
             'employee_summary' => array_map(fn($e) => [
                 'employeeId' => $e->getId(),
                 'total_hours' => $e->getTotalHours()
-            ], $this->employees)
+            ], $this->employees),
+            'infeasible_tasks' => $this->infeasibleTasks
         ];
     }
 }

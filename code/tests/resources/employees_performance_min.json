@@ -1,0 +1,27 @@
+[
+    {
+        "employeeId": 1,
+        "skillLevel": 1,
+        "hourlyRate": 100
+    },
+    {
+        "employeeId": 2,
+        "skillLevel": 2,
+        "hourlyRate": 400
+    },
+    {
+        "employeeId": 3,
+        "skillLevel": 2,
+        "hourlyRate": 350
+    },
+    {
+        "employeeId": 4,
+        "skillLevel": 3,
+        "hourlyRate": 300
+    },
+    {
+        "employeeId": 5,
+        "skillLevel": 1,
+        "hourlyRate": 200
+    }
+]

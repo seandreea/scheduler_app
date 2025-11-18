@@ -1,0 +1,151 @@
+[
+    {
+        "employeeId": 1,
+        "skillLevel": 1,
+        "hourlyRate": 100
+    },
+    {
+        "employeeId": 2,
+        "skillLevel": 2,
+        "hourlyRate": 400
+    },
+    {
+        "employeeId": 3,
+        "skillLevel": 2,
+        "hourlyRate": 350
+    },
+    {
+        "employeeId": 4,
+        "skillLevel": 3,
+        "hourlyRate": 300
+    },
+    {
+        "employeeId": 5,
+        "skillLevel": 1,
+        "hourlyRate": 200
+    },
+    {
+        "employeeId": 6,
+        "skillLevel": 1,
+        "hourlyRate": 150
+    },
+    {
+        "employeeId": 7,
+        "skillLevel": 3,
+        "hourlyRate": 700
+    },
+    {
+        "employeeId": 8,
+        "skillLevel": 1,
+        "hourlyRate": 80
+    },
+    {
+        "employeeId": 9,
+        "skillLevel": 2,
+        "hourlyRate": 500
+    },
+    {
+        "employeeId": 10,
+        "skillLevel": 1,
+        "hourlyRate": 120
+    },
+    {
+        "employeeId": 11,
+        "skillLevel": 1,
+        "hourlyRate": 100
+    },
+    {
+        "employeeId": 12,
+        "skillLevel": 2,
+        "hourlyRate": 400
+    },
+    {
+        "employeeId": 13,
+        "skillLevel": 2,
+        "hourlyRate": 350
+    },
+    {
+        "employeeId": 14,
+        "skillLevel": 3,
+        "hourlyRate": 300
+    },
+    {
+        "employeeId": 15,
+        "skillLevel": 1,
+        "hourlyRate": 200
+    },
+    {
+        "employeeId": 16,
+        "skillLevel": 1,
+        "hourlyRate": 150
+    },
+    {
+        "employeeId": 17,
+        "skillLevel": 3,
+        "hourlyRate": 700
+    },
+    {
+        "employeeId": 18,
+        "skillLevel": 1,
+        "hourlyRate": 80
+    },
+    {
+        "employeeId": 19,
+        "skillLevel": 2,
+        "hourlyRate": 500
+    },
+    {
+        "employeeId": 20,
+        "skillLevel": 1,
+        "hourlyRate": 120
+    },{
+        "employeeId": 21,
+        "skillLevel": 1,
+        "hourlyRate": 100
+    },
+    {
+        "employeeId": 22,
+        "skillLevel": 2,
+        "hourlyRate": 400
+    },
+    {
+        "employeeId": 23,
+        "skillLevel": 2,
+        "hourlyRate": 350
+    },
+    {
+        "employeeId": 24,
+        "skillLevel": 3,
+        "hourlyRate": 300
+    },
+    {
+        "employeeId": 25,
+        "skillLevel": 1,
+        "hourlyRate": 200
+    },
+    {
+        "employeeId": 26,
+        "skillLevel": 1,
+        "hourlyRate": 150
+    },
+    {
+        "employeeId": 27,
+        "skillLevel": 3,
+        "hourlyRate": 700
+    },
+    {
+        "employeeId": 28,
+        "skillLevel": 1,
+        "hourlyRate": 80
+    },
+    {
+        "employeeId": 29,
+        "skillLevel": 2,
+        "hourlyRate": 500
+    },
+    {
+        "employeeId": 30,
+        "skillLevel": 1,
+        "hourlyRate": 120
+    }
+]
